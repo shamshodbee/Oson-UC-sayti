@@ -40,7 +40,7 @@ export const fmt = (n: number) => n.toLocaleString("en-US").replace(/,/g, " ");
 
 export const FAQ = [
   { q: "UC qancha vaqtda tushadi?", a: "Buyurtma tasdiqlangach, UC odatda 1-5 daqiqa ichida hisobingizga tushadi. Xizmat 24/7 ishlaydi." },
-  { q: "Hisobim xavfsizmi? Parol kerakmi?", a: "Parol umuman kerak emas. Faqat PUBG Mobile ID raqamingiz yetarli, shuning uchun hisobingiz to'liq xavfsiz." },
+  { q: "Hisobim xavfsizmi? Parol kerakmi?", a: "Ha parol kerak ma'lumotlarning halqara Aouth bilan himoyalanadi. Faqat PUBG Mobile ID raqamingiz ham to'liq himoyalangan, shuning uchun hisobingiz to'liq xavfsiz." },
   { q: "To'lov va aloqa qanday amalga oshadi?", a: "Buyurtmadan so'ng ko'rsatilgan Gmail manzilingizga to'lov bo'yicha ko'rsatma va tasdiq xabari yuboriladi." },
   { q: "Muammo bo'lsa kimga murojaat qilaman?", a: "Buyurtma raqamingiz (masalan, #FUC-8492) bilan Gmail orqali yozing yoki Telegram'dagi qo'llab-quvvatlash xizmatiga murojaat qiling. Biz tezda javob beramiz." },
 ];

